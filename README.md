@@ -23,3 +23,7 @@ Push to `main`, then Settings > Pages > Deploy from branch `main` / root. Or:
 gh api -X POST repos/<owner>/shotframe/pages -f 'source[branch]=main' -f 'source[path]=/'
 ```
 Update the canonical/OG URLs in `index.html` and `sitemap.xml` if your URL differs.
+
+## Required: lock licenses to your store
+In `app.js` set `CONFIG.storeId` to your Lemon Squeezy store ID (Settings → Stores, numeric). Until it's set, a valid license key from *any* Lemon Squeezy store unlocks Pro.
+Stored keys are re-checked weekly, so a cancelled or expired subscription loses Pro automatically.
